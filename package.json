@@ -1,0 +1,35 @@
+{
+  "name": "mcp-remote-docker",
+  "version": "1.0.0",
+  "description": "MCP server for remote Docker management, log streaming, file transfer, and deploy orchestration over SSH",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-remote-docker": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "docker",
+    "ssh",
+    "remote",
+    "deploy",
+    "model-context-protocol"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
